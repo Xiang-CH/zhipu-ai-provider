@@ -1,5 +1,10 @@
 # zhipu-ai-provider
 
+## 0.5.0
+- Upgrade to AI SDK 7 and Provider V4 for chat, embeddings, and image generation. Node.js 22 or later is required.
+- Support the SDK reasoning option while preserving Zhipu-specific overrides.
+- Use the configured fetch function for generated images and reject failed downloads.
+
 ## 0.4.1
 - Load patched Zod as a runtime dependency instead of bundling it.
 
